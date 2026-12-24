@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { getUser, clearAuth } from './api.js';
 import Login from './pages/Login.jsx';
 import Board from './pages/Board.jsx';
@@ -57,6 +58,7 @@ export default function App() {
       </header>
       <main id="main" className="container">{page}</main>
       <footer className="footer"><p>TeamForge — Hack4Hack Crew Hiring Challenge 2026, PS1. Race-proof team formation: one seat, one winner.</p></footer>
+      <Analytics />
     </div>
   );
 }
